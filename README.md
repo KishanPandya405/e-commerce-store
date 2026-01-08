@@ -22,7 +22,7 @@ Product Listing
 - Products fetched from Fake Store API
 - Add to Cart functionality
 - Button state changes:
-  - `Add To Cart` → `✓ Added / Go to Cart`
+  - `Add To Cart` → `Added / Go to Cart`
 - Prevents duplicate cart entries
 
 Cart Page
